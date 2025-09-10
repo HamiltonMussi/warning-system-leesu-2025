@@ -1,0 +1,26 @@
+{
+    "stations": [
+        {
+            "name": "Lariboisiere",
+            "historical_code": 75110001,
+            "forecast_code": "27826/paris_10eme_arrondissement"
+        }, 
+        {
+            "name": "Le Bourget",
+            "historical_code": 7150,
+            "forecast_code": "33229/le_bourget"
+
+        },
+        {
+            "name": "Longchamp",
+            "historical_code": 75116008,
+            "forecast_code": "27832/paris_16eme_arrondissement"
+        }
+    ],
+    "date_parameters": {
+        "start_year": "2019",
+        "end_year": "2023",
+        "start_month_day": "05/15",
+        "end_month_day": "09/30"
+    }
+}

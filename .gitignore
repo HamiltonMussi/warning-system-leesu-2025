@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+.vscode/
+.ipynb_checkpoints
+
+# Virtual environments
+venv/
+
+# OS
+.DS_Store
+
+# Data
+contamination_data/
+precipitation_data/
+processed_data/
